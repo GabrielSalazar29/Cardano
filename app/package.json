@@ -1,0 +1,22 @@
+{
+  "name": "cardano-poc-app",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Off-chain TypeScript app for the Cardano POC",
+  "scripts": {
+    "postinstall": "node scripts/patch-libsodium.mjs",
+    "wallets:init": "tsx src/wallets-init.ts",
+    "demo:transfer": "tsx src/01-transfer.ts",
+    "demo:mint": "tsx src/02-mint.ts",
+    "demo:lock-unlock": "tsx src/03-lock-unlock.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@lucid-evolution/lucid": "^0.4.29"
+  }
+}
